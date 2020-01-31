@@ -13,7 +13,7 @@ The design patterns are a user tested and trusted set of **preferred digital cap
 
 ### What's considered as a pattern? 
 
-for example <a class="text-gray-dark no-underline" href="#url">
+for example <a class="text-gray-dark no-underline" href="https://github.com/EmmaJem/Design-Pattern-Library/wiki/Book">
   'Book'<span class="link-hover-blue"></span>
 </a>
 
