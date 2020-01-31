@@ -2,4 +2,4 @@
  
  [User details]()
 
- [Book]()
+ [Book](https://github.com/EmmaJem/Design-Patterns/wiki/Book)
