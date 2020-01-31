@@ -1,21 +1,21 @@
-# Design Patterns
-
+# Design Patterns 
+> ## Patterns are best practice design solutions for specific user-focused tasks and page types. 
 
 ![image](https://user-images.githubusercontent.com/60506937/73541514-9063db80-442a-11ea-8a0d-cb9267ca4cfc.png)
 
-> **Patterns are best practice design solutions for specific user-focused tasks and page types.**
-
-## Who are these patterns for?
-
+### Who are these patterns for?
 
 For the **Digital Team** ​who need to have a **consistent system** to design and implement user journeys.
 ​
-## Why are they needed?
+### Why are they needed?
 
 The design patterns are a user tested and trusted set of **preferred digital capabilities** that enable clarity, speed and consistency of design and delivery. ​Unlike bespoke development,​ design patterns are setting a standard for a **consistent voice**, **tone and brand**.
 
-## What's considered as a pattern? 
+### What's considered as a pattern? 
 
 for example <a class="text-gray-dark no-underline" href="#url">
   'Book'<span class="link-hover-blue"></span>
 </a>
+
+
+
