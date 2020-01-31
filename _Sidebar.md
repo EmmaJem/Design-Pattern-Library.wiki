@@ -1,4 +1,4 @@
- [Home](https://github.com/EmmaJem/Design-Patterns/wiki)
+ [Home](https://github.com/EmmaJem/Design-Pattern-Library/wiki/Design-Pattern-Library)
 
  [Book](https://github.com/EmmaJem/Design-Patterns/wiki/Book)
 
