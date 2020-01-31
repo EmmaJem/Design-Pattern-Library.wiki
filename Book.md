@@ -1,1 +1,9 @@
-book pattern
+# Book
+
+### When should this pattern be used? 
+
+This pattern should be used when the user wants to **book an appointment** or service request with a council service. An example of this could be the following: booking a school trip, having a pest control treatment done, booking a taxi driver knowledge test.
+
+### What does this pattern consist of?
+
+An **interactive calendar** date picker with a **time selection** feature (when needed) for users to book with ease using the Stockpot council website. It includes the ability to tab between time slots through morning and afternoon. The calendar component can also be used in any forms that require the user to select a date (within reason, for example avoid using this component for memorable dates). 
