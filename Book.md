@@ -8,6 +8,7 @@ This pattern should be used when the user wants to **book an appointment** or se
 
 An **interactive calendar** date picker with a **time selection** feature (when needed) for users to book with ease using the Stockpot council website. It includes the ability to tab between time slots through morning and afternoon. The calendar component can also be used in any forms that require the user to select a date (within reason, for example **avoid** using this component for **memorable dates**). 
 
+
 > ### Examples
 
 ![image](https://user-images.githubusercontent.com/60506937/73725976-770ea800-4726-11ea-92b6-dffc1bcfbd3a.png) 
@@ -15,6 +16,8 @@ An **interactive calendar** date picker with a **time selection** feature (when 
 ![image](https://user-images.githubusercontent.com/60506937/73726965-70813000-4728-11ea-91d6-edd69253dacc.png)
 
 # Implementing the pattern 
+
+
 
 > ### Development and coding
 ~~~ 
@@ -58,6 +61,14 @@ An **interactive calendar** date picker with a **time selection** feature (when 
 
 > ### Content
 
+There are three different scenarios in which IAG is needed to accompany the calendar dependent on the context and journey the user has taken.
+
+**Example 1:**
+
+![image](https://user-images.githubusercontent.com/60506937/73740466-286e0780-4740-11ea-96db-6b20c17d4c07.png) 
+
+This example is **service specific** and would only show if the user doesn't have the **capability** to select a time due to service choosing it for them. 
+
 > ### Rules
 
-<a class="n" href="https://github.com/EmmaJem/Design-Pattern-Library/wiki/Book-Research">Research into the pattern</a>
+# <a class="n" href="https://github.com/EmmaJem/Design-Pattern-Library/wiki/Book-Research"> Research into 'Book'</a>
