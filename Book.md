@@ -65,9 +65,21 @@ There are three different scenarios in which IAG is needed to accompany the cale
 
 **Example 1:**
 
-![image](https://user-images.githubusercontent.com/60506937/73740466-286e0780-4740-11ea-96db-6b20c17d4c07.png) 
+> ![image](https://user-images.githubusercontent.com/60506937/73740466-286e0780-4740-11ea-96db-6b20c17d4c07.png) 
 
 This example is **service specific** and would only show if the user doesn't have the **capability** to select a time due to service choosing it for them. 
+
+**Example 2:**
+
+> ![image](https://user-images.githubusercontent.com/60506937/73740492-36bc2380-4740-11ea-87ef-64f18d2d9872.png)
+
+This IAG would only be shown on the morning/afternoon **tabs** dependent on which no longer have any **available appointments**.
+
+**Example 3:**
+
+> ![image](https://user-images.githubusercontent.com/60506937/73740525-43407c00-4740-11ea-9122-f1399791bc31.png)
+
+This IAG would be shown when the **next available** appointment is further than **3 months in advance**; reassuring the user as to why the calendar has jumped from today's date due to availability. 
 
 > ### Rules
 
