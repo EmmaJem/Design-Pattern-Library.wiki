@@ -15,6 +15,9 @@ An **interactive calendar** date picker with a **time selection** feature (when 
 ![image](https://user-images.githubusercontent.com/60506937/73726894-492a6300-4728-11ea-8a2b-4a64493902d9.png)
 ![image](https://user-images.githubusercontent.com/60506937/73726965-70813000-4728-11ea-91d6-edd69253dacc.png)
 
+> ### Flow 
+![image](https://user-images.githubusercontent.com/60506937/73742698-e7c4bd00-4744-11ea-9a7a-bbc787875fbc.png)
+
 # Implementing the pattern 
 
 
@@ -81,6 +84,24 @@ This IAG would only be shown on the morning/afternoon **tabs** dependent on whic
 
 This IAG would be shown when the **next available** appointment is further than **3 months in advance**; reassuring the user as to why the calendar has jumped from today's date due to availability. 
 
-> ### Rules
+> ### Design rules
+
+**End points**
+
+* **Success page**
+
+> ![image](https://user-images.githubusercontent.com/60506937/73742886-50ac3500-4745-11ea-8d9d-95e8fb42b57b.png)
+
+* **No available appointments**
+
+> ![image](https://user-images.githubusercontent.com/60506937/73740559-4e93a780-4740-11ea-9717-cb0791b94024.png)
+
+Disabled dates and chevrons 
+tabbing 
+
+
+
+
+**<a class="link-gray-dark"  href="#url">Service Rules </a>**
 
 # <a class="n" href="https://github.com/EmmaJem/Design-Pattern-Library/wiki/Book-Research"> Research into 'Book'</a>
