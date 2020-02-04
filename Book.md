@@ -13,3 +13,49 @@ An **interactive calendar** date picker with a **time selection** feature (when 
 ![image](https://user-images.githubusercontent.com/60506937/73725976-770ea800-4726-11ea-92b6-dffc1bcfbd3a.png) 
 ![image](https://user-images.githubusercontent.com/60506937/73726894-492a6300-4728-11ea-8a2b-4a64493902d9.png)
 ![image](https://user-images.githubusercontent.com/60506937/73726965-70813000-4728-11ea-91d6-edd69253dacc.png)
+
+# Implementing the pattern 
+
+> ### Development and coding
+~~~ 
+<h1>CSS Calendar</h1>
+<div class="month">      
+ <ul>
+   <li class="prev">&#10094;</li>
+   <li class="next">&#10095;</li>
+   <li>
+     August<br>
+     <span style="font-size:18px">2017</span>
+   </li>
+ </ul>
+</div>
+<ul class="weekdays">
+ <li>Mo</li>
+ <li>Tu</li>
+ <li>We</li>
+ <li>Th</li>
+ <li>Fr</li>
+ <li>Sa</li>
+ <li>Su</li>
+</ul>
+<ul class="days">  
+ <li>1</li>
+ <li>2</li>
+ <li>3</li>
+ <li>4</li>
+ <li>5</li>
+ <li>6</li>
+ <li>7</li>
+ <li>8</li>
+ <li>9</li>
+ <li><span class="active">10</span></li>
+ <li>11</li>
+ <li>12</li>
+ <li>13</li>
+</ul>
+
+~~~
+
+> ### Content
+
+> ### Rules
