@@ -1,4 +1,3 @@
-# Design Patterns 
 > ## Patterns are best practice design solutions for specific user-focused tasks and page types. 
 
 ![image](https://user-images.githubusercontent.com/60506937/73541514-9063db80-442a-11ea-8a0d-cb9267ca4cfc.png)
