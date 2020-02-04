@@ -1,5 +1,3 @@
-# Book
-
 ### When should this pattern be used? 
 
 This pattern should be used when the user wants to **book an appointment** or service request with a council service. An example of this could be the following: booking a school trip, having a pest control treatment done, booking a taxi driver knowledge test.
