@@ -11,6 +11,8 @@ For the **Digital Team** ​who need to have a **consistent system** to design a
 
 The design patterns are a user tested and trusted set of **preferred digital capabilities** that enable clarity, speed and consistency of design and delivery. ​Unlike bespoke development,​ design patterns are setting a standard for a **consistent voice**, **tone and brand**.
 
+This library is a **shared** set of **guidelines** and **best practice** to enable prototyping new ways of delivering the same types of experiences for different services, improving the user experience and **streamlining** the work that is required to run the service.
+
 ### What's considered as a pattern? 
 
 for example <a class="text-gray-dark no-underline" href="https://github.com/EmmaJem/Design-Pattern-Library/wiki/Book">
