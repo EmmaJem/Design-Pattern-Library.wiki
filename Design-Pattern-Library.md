@@ -18,4 +18,7 @@ for example <a class="text-gray-dark no-underline" href="https://github.com/Emma
 </a>
 
 
+To navigate this library use the sidebar navigation links
+
+
 
