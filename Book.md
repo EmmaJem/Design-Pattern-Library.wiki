@@ -59,3 +59,5 @@ An **interactive calendar** date picker with a **time selection** feature (when 
 > ### Content
 
 > ### Rules
+
+<a class="link-gray" href="#url">link-gray</a>
