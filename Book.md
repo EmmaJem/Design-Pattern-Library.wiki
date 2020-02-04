@@ -60,4 +60,4 @@ An **interactive calendar** date picker with a **time selection** feature (when 
 
 > ### Rules
 
-<a class="link-gray" href="#url">link-gray</a>
+<a class="n" href="https://github.com/EmmaJem/Design-Pattern-Library/wiki/Book-Research">Research into the pattern</a>
