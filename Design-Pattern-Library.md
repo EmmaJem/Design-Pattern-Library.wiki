@@ -15,9 +15,9 @@ This library is a **shared** set of **guidelines** and **best practice** to enab
 
 ### What's considered as a pattern? 
 
-for example <a class="text-gray-dark no-underline" href="https://github.com/EmmaJem/Design-Pattern-Library/wiki/Book">
+The first pattern created as a part of this library was <a class="text-gray-dark no-underline" href="https://github.com/EmmaJem/Design-Pattern-Library/wiki/Book">
   'Book'<span class="link-hover-blue"></span>
-</a>
+</a>. 
 
 
 To navigate this library use the sidebar navigation links
