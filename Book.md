@@ -16,7 +16,10 @@ An **interactive calendar** date picker with a **time selection** feature (when 
 > ### Flow 
 ![image](https://user-images.githubusercontent.com/60506937/73742698-e7c4bd00-4744-11ea-9a7a-bbc787875fbc.png)
 
-# Implementing the pattern 
+***
+
+
+## Implementing the pattern 
 
 
 
@@ -60,6 +63,9 @@ An **interactive calendar** date picker with a **time selection** feature (when 
 
 ~~~
 
+***
+
+
 > ### Content
 
 There are three different scenarios in which IAG is needed to accompany the calendar dependent on the context and journey the user has taken.
@@ -82,9 +88,24 @@ This IAG would only be shown on the morning/afternoon **tabs** dependent on whic
 
 This IAG would be shown when the **next available** appointment is further than **3 months in advance**; reassuring the user as to why the calendar has jumped from today's date due to availability. 
 
+***
+
 > ### Design rules
 
-**End points**
+* Calendar format
+* User can select a date  
+* Automatically shows next available appointment   
+* Cannot show more than a year in advance   
+* Will separate dates between AM and PM
+* Unavailable dates are greyed out
+* Does not show unavailable appointments 
+* Option to not show specific times  
+* No limit on number of appointments per day 
+* Will only show one day’s appointments at a time   
+* Cannot create a re-occurring appointment
+
+
+> ### End points
 
 * **Success page**
 
@@ -104,11 +125,7 @@ When a date has **no availability**, it will be disabled so that the user cannot
 
 When the booking system has reached it's **limit** of dates it can show, the **chevron** to go to the next month will be **removed** so that the user **cannot proceed** to months which have yet been assigned appointments. 
 
-
-
-tabbing 
-
-
+***
 
 
 **<a class="link-gray-dark"  href="#url">Service Rules </a>**
