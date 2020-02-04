@@ -96,7 +96,18 @@ This IAG would be shown when the **next available** appointment is further than 
 
 > ![image](https://user-images.githubusercontent.com/60506937/73740559-4e93a780-4740-11ea-9717-cb0791b94024.png)
 
-Disabled dates and chevrons 
+**Disabled states**
+
+> ![image](https://user-images.githubusercontent.com/60506937/73746663-a1279080-474d-11ea-814c-50b6e2abccc0.png)
+
+When a date has **no availability**, it will be disabled so that the user cannot select that date.
+
+> ![image](https://user-images.githubusercontent.com/60506937/73746754-d7fda680-474d-11ea-9130-d42542291ddc.png)
+
+When the booking system has reached it's **limit** of dates it can show, the **chevron** to go to the next month will be **removed** so that the user **cannot proceed** to months which have yet been assigned appointments. 
+
+
+
 tabbing 
 
 
