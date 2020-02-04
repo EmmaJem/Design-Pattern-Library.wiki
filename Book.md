@@ -114,3 +114,6 @@ tabbing
 **<a class="link-gray-dark"  href="#url">Service Rules </a>**
 
 # <a class="n" href="https://github.com/EmmaJem/Design-Pattern-Library/wiki/Book-Research"> Research into 'Book'</a>
+
+### Related patterns
+* **<a class="link-gray-dark"  href="#url"> Check </a>**
