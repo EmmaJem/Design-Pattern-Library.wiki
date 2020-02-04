@@ -8,5 +8,5 @@ This pattern should be used when the user wants to **book an appointment** or se
 
 An **interactive calendar** date picker with a **time selection** feature (when needed) for users to book with ease using the Stockpot council website. It includes the ability to tab between time slots through morning and afternoon. The calendar component can also be used in any forms that require the user to select a date (within reason, for example avoid using this component for memorable dates). 
 
-> ## Example 
+> ### Example 
 ![image](https://user-images.githubusercontent.com/60506937/73725976-770ea800-4726-11ea-92b6-dffc1bcfbd3a.png)
