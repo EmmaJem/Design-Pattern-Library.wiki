@@ -23,6 +23,6 @@ To gain further insight into how booking systems work, competitive analysis from
 
 ### As-is journeys 
 
-By identifying the **as is** journey for all the services that involves a booking process, whether we have an online service or not, will help us to come up with a design that is catered for and fit for purpose.
+By identifying the **as is** journey for all the services that involve a booking process, whether we have an online service or not, will help us to come up with a design that is catered for and fit for purpose.
 
 > ![image](https://user-images.githubusercontent.com/60506937/73759550-06867c00-4764-11ea-9628-de785b6d33fb.png)
